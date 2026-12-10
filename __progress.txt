@@ -1,4 +1,5 @@
 # lc-progress v2
+# visit v_658HImqC7w
 /components/demo	1/1	0/0	2026-07-16T23:30:02.612Z	miauwm27/lightcodepedia	0/0
 /components/examples/adopt_wanda	2/2	0/0	2026-06-27T12:56:18.380Z	miauwm27/lightcodepedia	0/0
 /components/examples/model	1/1	0/0	2026-07-02T21:19:04.111Z	miauwm27/lightcodepedia	0/0
@@ -40,7 +41,8 @@ gh:michelzam/lightcodepedia/docs/_410/databases/module_11#q:quiz-6	q	2026-11-16T
 gh:michelzam/lightcodepedia/docs/_410/databases/module_11#q:quiz-7	q	2026-11-16T22:35:58.414Z	2026-11-16T22:36:12.026Z	2026-11-16T22:36:12.027Z
 gh:michelzam/lightcodepedia/docs/_410/databases/module_11#q:quiz-8	q	2026-11-16T22:36:14.522Z	2026-11-16T22:36:22.942Z	2026-11-16T22:36:25.488Z
 gh:michelzam/lightcodepedia/docs/_410/databases/module_11#q:quiz-9	q	2026-11-16T22:57:32.482Z	2026-11-17T03:53:16.347Z	2026-11-17T03:53:17.265Z
-gh:michelzam/lightcodepedia/docs/_410/databases/module_12	0/0	1/1	2026-12-05T19:37:04.247Z	miauwm27/lightcodepedia	0/8
-gh:michelzam/lightcodepedia/docs/_410/databases/module_12#activity_proof	f	engaging_query	green		2026-11-23T23:47:11.095Z	0/8
+gh:michelzam/lightcodepedia/docs/_410/databases/module_12	0/0	1/1	2026-12-10T18:02:48.439Z	miauwm27/lightcodepedia	0/13
+gh:michelzam/lightcodepedia/docs/_410/databases/module_12#activity_proof	f	engaging_query	green		2026-11-23T23:47:11.095Z	0/13
 gh:michelzam/lightcodepedia/docs/_410/databases/module_12#q:quiz-1	q	2026-11-24T18:02:38.863Z		
-crc 491e0a0b
+gh:michelzam/lightcodepedia/docs/_410/databases/module_12#q:quiz-2	q	2026-12-10T18:09:33.699Z		
+crc 02562504
